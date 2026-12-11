@@ -152,7 +152,7 @@ const PERGUNTAS = [
         @if (q() && passo() >= 2) {
           <g class="entra">
             <path [attr.d]="'M' + q()!.x + ' ' + (q()!.y - 11) + 'l11 11-11 11-11-11z'" style="fill: var(--g4)" stroke="var(--tinta)" />
-            <text [attr.x]="q()!.x" [attr.y]="q()!.y - 15" text-anchor="middle" font-size="11" font-weight="700" fill="var(--tinta)">sua pergunta</text>
+            <text [attr.x]="q()!.x" [attr.y]="q()!.y + 25" text-anchor="middle" font-size="11" font-weight="700" fill="var(--tinta)">sua pergunta</text>
           </g>
         }
       </svg>
