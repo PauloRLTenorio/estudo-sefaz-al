@@ -1,0 +1,6 @@
+/dist
+/node_modules
+/.angular
+/.claude
+.DS_Store
+npm-debug.log
